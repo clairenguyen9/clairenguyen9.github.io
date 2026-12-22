@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Job Seeker Assistant case study · Claire Nguyen</title>
+  <meta name="description" content="PM 501 course project: a project charter and investment pitch for an AI job seeker assistant, built around a controlled 12-week pilot." />
+  <meta name="theme-color" content="#081322" />
+  <meta property="og:title" content="AI Job Seeker Assistant case study · Claire Nguyen" />
+  <meta property="og:description" content="PM 501 course project: a project charter and investment pitch for an AI job seeker assistant, built around a controlled 12-week pilot." />
+  <meta property="og:image" content="../../images/wwr/slide-04-1600.webp" />
+  <link rel="icon" href="../../favicon.svg" type="image/svg+xml" />
+  <script type="module" crossorigin src="../../assets/main-BqzISBdC.js"></script>
+  <link rel="stylesheet" crossorigin href="../../assets/main-Co-_sZq4.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="nav" id="top">
+    <nav class="container nav__inner" aria-label="Main">
+      <a class="nav__brand" href="../../" aria-label="Claire Nguyen, home">
+        <span class="nav__mark" aria-hidden="true">CN</span><span>Claire Nguyen</span>
+      </a>
+      <button class="nav__toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+      <ul class="nav__links" id="nav-links">
+        <li><a href="../../#about">About</a></li>
+        <li><a href="../../#work" aria-current="true">Work</a></li>
+        <li><a href="../../#experience">Experience</a></li>
+        <li><a href="../../#skills">Skills</a></li>
+        <li><a href="../../#resume">Resume</a></li>
+        <li><a href="../../#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="cs-hero cinema" aria-labelledby="cs-title">
+      <div class="container">
+        <a class="crumb" href="../../#work"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg> All case studies</a>
+        <p class="eyebrow">Case study 03 · AI product planning</p>
+        <h1 id="cs-title">AI Job Seeker Assistant: the business case for an AI pilot</h1>
+        <p class="cs-hero__lede">A project charter and investment pitch for adding an AI assistant to a remote-jobs marketplace, with success criteria, scope, budget, risks and decision gates.</p>
+        <ul class="tags" aria-label="Project labels">
+<li class="tag tag--type">Academic · PM 501</li>
+<li class="tag">Product Manager</li>
+<li class="tag">AI product</li>
+<li class="tag">Business case</li>
+        </ul>
+        <div class="letterbox">
+          <img src="../../images/wwr/slide-04-1600.webp" srcset="../../images/wwr/slide-04-800.webp 800w, ../../images/wwr/slide-04-1600.webp 1600w" sizes="(max-width: 1200px) 100vw, 1180px" alt="Slide: project objectives and success criteria with a 10,000-seeker controlled experiment" width="1600" height="900" fetchpriority="high" />
+        </div>
+      </div>
+    </section>
+
+    <section class="tldr" aria-label="Summary">
+      <div class="container">
+        <div class="tldr__card">
+<div class="tldr__cell"><h2>The problem</h2><p>In the case, revenue fell 9.4% in three quarters as employers stopped reposting, and seekers spent 45 minutes per application.</p></div>
+<div class="tldr__cell"><h2>My role</h2><p>Product Manager and author of the project charter and investment pitch.</p></div>
+<div class="tldr__cell"><h2>Methods</h2><p>Project charter, success criteria, A/B pilot design, MVP scoping, stakeholder grid, schedule with gates, budget, ROI, risk register, WBS.</p></div>
+<div class="tldr__cell"><h2>Outcome</h2><p>A $500K, 12-week controlled pilot proposal with up to $200K more released only at Gate 2.</p></div>
+        </div>
+        <div class="honesty"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01M11 12h1v5h1"/></svg><p>Course project based on an assumed case. All internal figures (revenue, budget, ROI) are case assumptions, not real company data.</p></div>
+      </div>
+    </section>
+
+    <div class="section">
+      <div class="container cs-layout">
+        <nav class="toc" aria-label="On this page">
+          <h2>On this page</h2>
+          <ol>
+<li><a href="#why">Why this project</a></li>
+<li><a href="#success">Success criteria</a></li>
+<li><a href="#scope">Scope</a></li>
+<li><a href="#delivery">Delivery</a></li>
+<li><a href="#budget">Budget & value</a></li>
+<li><a href="#risk">Risk & quality</a></li>
+<li><a href="#ask">The ask</a></li>
+<li><a href="#shows">What this shows</a></li>
+          </ol>
+        </nav>
+        <article>
+<section class="chapter" id="why" aria-labelledby="why-t">
+<span class="chapter__label">01 · Why this project</span>
+<h2 id="why-t">Revenue is falling for a fixable reason.</h2>
+<p>The case is set at WeWorkRemotely (WWR), a remote-jobs marketplace. In the case, quarterly revenue fell 9.4% over three quarters, from $2.45M to $2.22M, as fewer employers posted again (48% down to 41%). Doing nothing would cost about $1.1M in revenue the next year.</p>
+<p>The root cause sits on both sides of the marketplace:</p>
+<div class="grid-2">
+  <div class="box"><h3>Job seekers</h3><ul><li>45 minutes to prepare one application</li><li>Only 22% of Apply clicks end in a submission</li><li>28% come back within 30 days</li></ul></div>
+  <div class="box"><h3>Employers</h3><ul><li>60–70% of applications miss basic requirements</li><li>41% post again, down from 48%</li><li>95% of WWR revenue depends on employers posting</li></ul></div>
+</div>
+<div class="pull"><p>Competitors have already moved: LinkedIn and Indeed offer AI matching and application help. WWR offers none.</p></div>
+<div class="gallery">
+<figure class="figure reveal">
+  <button type="button" data-full="../../images/wwr/slide-02-1600.webp" aria-label="Enlarge: Slide: revenue decline chart and lost revenue estimate">
+    <img src="../../images/wwr/slide-02-800.webp" srcset="../../images/wwr/slide-02-800.webp 800w, ../../images/wwr/slide-02-1600.webp 1600w" sizes="(max-width: 900px) 100vw, 800px" alt="Slide: revenue decline chart and lost revenue estimate" loading="lazy" width="1600" height="900" />
+  </button>
+  <figcaption>Purpose and business justification.</figcaption>
+</figure>
+<figure class="figure reveal">
+  <button type="button" data-full="../../images/wwr/slide-03-1600.webp" aria-label="Enlarge: Slide: root cause on both sides of the marketplace">
+    <img src="../../images/wwr/slide-03-800.webp" srcset="../../images/wwr/slide-03-800.webp 800w, ../../images/wwr/slide-03-1600.webp 1600w" sizes="(max-width: 900px) 100vw, 800px" alt="Slide: root cause on both sides of the marketplace" loading="lazy" width="1600" height="900" />
+  </button>
+  <figcaption>Root cause: both sides are losing.</figcaption>
+</figure>
+</div>
+</section>
+<section class="chapter" id="success" aria-labelledby="success-t">
+<span class="chapter__label">02 · What success looks like</span>
+<h2 id="success-t">Prove value with a controlled experiment.</h2>
+<p>The objective: launch a controlled MVP within 12 weeks and $500K, with 10,000 seekers using the AI assistant and 10,000 keeping today's portal as a control.</p>
+<div class="table-wrap"><table>
+  <thead><tr><th>Criterion</th><th>Target</th><th>How we measure</th></tr></thead>
+  <tbody>
+    <tr><td><strong>Preparation time</strong></td><td>20% lower median</td><td>Opening a job to submitting</td></tr>
+    <tr><td><strong>Submit rate</strong></td><td>+5 points vs. control</td><td>Funnel analytics</td></tr>
+    <tr><td><strong>Activation</strong></td><td>≥30% of invited</td><td>1+ AI action within 14 days</td></tr>
+    <tr><td><strong>Satisfaction</strong></td><td>≥80%</td><td>4 or 5 on a 1–5 survey</td></tr>
+    <tr><td><strong>AI accuracy</strong></td><td>≥90%, zero fabrications</td><td>500 human-reviewed cases</td></tr>
+    <tr><td><strong>AI fairness</strong></td><td>Ratio ≥0.8</td><td>Match scores across groups</td></tr>
+  </tbody>
+</table></div>
+<figure class="figure reveal">
+  <button type="button" data-full="../../images/wwr/slide-04-1600.webp" aria-label="Enlarge: Slide: project objectives and success criteria">
+    <img src="../../images/wwr/slide-04-800.webp" srcset="../../images/wwr/slide-04-800.webp 800w, ../../images/wwr/slide-04-1600.webp 1600w" sizes="(max-width: 900px) 100vw, 800px" alt="Slide: project objectives and success criteria" loading="lazy" width="1600" height="900" />
+  </button>
+  <figcaption>Objectives and success criteria.</figcaption>
+</figure>
+</section>
+<section class="chapter" id="scope" aria-labelledby="scope-t">
+<span class="chapter__label">03 · What we will build</span>
+<h2 id="scope-t">A focused MVP built on what WWR already has.</h2>
+<div class="grid-2">
+  <div class="box"><h3>Job matching</h3><p>A fit score for each job, with reasons and time-zone eligibility.</p></div>
+  <div class="box"><h3>Resume and cover letter</h3><p>Editable drafts tailored to each job; the seeker stays in control.</p></div>
+  <div class="box"><h3>Consent and privacy</h3><p>Opt-in use of profile data, explained in plain language.</p></div>
+  <div class="box"><h3>Feedback and analytics</h3><p>Every output can be rated; usage is measured from day one.</p></div>
+</div>
+<p><strong>Deferrable if we fall behind:</strong> interview coaching, application tracking. <strong>Out of scope:</strong> automatic applications, employer hiring decisions, a standalone app.</p>
+</section>
+<section class="chapter" id="delivery" aria-labelledby="delivery-t">
+<span class="chapter__label">04 · How we deliver</span>
+<h2 id="delivery-t">12 weeks, three sprints, two decision gates.</h2>
+<p>A hybrid approach: requirements and design, three build sprints with continuous QA and security, then evaluation, user acceptance testing and a security gate before a go/no-go decision. As Product Manager, I owned requirements, outcomes and the product after handover, with authority over backlog priority within the MVP.</p>
+<p>A power/interest grid set how each stakeholder is engaged: the CEO sponsor and security are managed closely; legal, privacy and finance are kept satisfied; engineering, UX, marketing and pilot users are kept informed; employers are monitored through application quality.</p>
+<figure class="figure reveal">
+  <button type="button" data-full="../../images/wwr/slide-08-1600.webp" aria-label="Enlarge: Slide: 12-week schedule with sprints and decision gates">
+    <img src="../../images/wwr/slide-08-800.webp" srcset="../../images/wwr/slide-08-800.webp 800w, ../../images/wwr/slide-08-1600.webp 1600w" sizes="(max-width: 900px) 100vw, 800px" alt="Slide: 12-week schedule with sprints and decision gates" loading="lazy" width="1600" height="900" />
+  </button>
+  <figcaption>Approach, schedule and milestones.</figcaption>
+</figure>
+</section>
+<section class="chapter" id="budget" aria-labelledby="budget-t">
+<span class="chapter__label">05 · Budget &amp; value</span>
+<h2 id="budget-t">$500K committed; $200K only if the pilot proves value.</h2>
+<p>The cost baseline is $470K: $330K for labour (8 people, 3,520 hours), $45K for AI technology and cloud, $30K for security, research and testing, $25K for marketing and training, and a $40K contingency. With a $30K management reserve, $500K is committed at Gate 1. Up to $200K more is released at Gate 2 only if targets are met.</p>
+<div class="grid-2">
+  <div class="box box--accent"><h3>Base case</h3><p><strong>+$2.2M a year</strong>, 3-year ROI 286%, payback in about 12 months (3% of 380K active seekers buy Pro; employer revenue +6%).</p></div>
+  <div class="box"><h3>Conservative case</h3><p><strong>+$1.1M a year</strong>, 3-year ROI 93%, payback in about 18 months (1.5% buy Pro; employer revenue +3%).</p></div>
+</div>
+<p>The project breaks even at just 0.9% Pro conversion.</p>
+<div class="gallery">
+<figure class="figure reveal">
+  <button type="button" data-full="../../images/wwr/slide-09-1600.webp" aria-label="Enlarge: Slide: budget breakdown">
+    <img src="../../images/wwr/slide-09-800.webp" srcset="../../images/wwr/slide-09-800.webp 800w, ../../images/wwr/slide-09-1600.webp 1600w" sizes="(max-width: 900px) 100vw, 800px" alt="Slide: budget breakdown" loading="lazy" width="1600" height="900" />
+  </button>
+  <figcaption>Budget.</figcaption>
+</figure>
+<figure class="figure reveal">
+  <button type="button" data-full="../../images/wwr/slide-10-1600.webp" aria-label="Enlarge: Slide: cost-benefit analysis with base and conservative cases">
+    <img src="../../images/wwr/slide-10-800.webp" srcset="../../images/wwr/slide-10-800.webp 800w, ../../images/wwr/slide-10-1600.webp 1600w" sizes="(max-width: 900px) 100vw, 800px" alt="Slide: cost-benefit analysis with base and conservative cases" loading="lazy" width="1600" height="900" />
+  </button>
+  <figcaption>Cost-benefit analysis.</figcaption>
+</figure>
+</div>
+</section>
+<section class="chapter" id="risk" aria-labelledby="risk-t">
+<span class="chapter__label">06 · Risk &amp; quality</span>
+<h2 id="risk-t">Nothing ships unless it is accurate, fair and secure.</h2>
+<p>Every major risk has an owner, an early warning and a response. The one I owned as Product Manager was the highest-impact: <strong>inaccurate or biased AI</strong>. If accuracy dropped below 85% or fairness below 0.85 in a sprint, the plan was to fix it before go/no-go or disable the failing feature.</p>
+<ul>
+  <li><strong>Accuracy:</strong> at least 90% correct on 500 human-reviewed cases, with zero fabricated credentials.</li>
+  <li><strong>Fairness:</strong> a selection-rate ratio of at least 0.8 across region, career gaps and non-native English speakers.</li>
+  <li><strong>Security:</strong> consent flow, access control and an external pen test; security can veto launch.</li>
+</ul>
+<div class="gallery">
+<figure class="figure reveal">
+  <button type="button" data-full="../../images/wwr/slide-11-1600.webp" aria-label="Enlarge: Slide: key risks with owners, triggers and responses">
+    <img src="../../images/wwr/slide-11-800.webp" srcset="../../images/wwr/slide-11-800.webp 800w, ../../images/wwr/slide-11-1600.webp 1600w" sizes="(max-width: 900px) 100vw, 800px" alt="Slide: key risks with owners, triggers and responses" loading="lazy" width="1600" height="900" />
+  </button>
+  <figcaption>Key risks.</figcaption>
+</figure>
+<figure class="figure reveal">
+  <button type="button" data-full="../../images/wwr/slide-13-1600.webp" aria-label="Enlarge: Slide: quality management for accuracy, fairness and security">
+    <img src="../../images/wwr/slide-13-800.webp" srcset="../../images/wwr/slide-13-800.webp 800w, ../../images/wwr/slide-13-1600.webp 1600w" sizes="(max-width: 900px) 100vw, 800px" alt="Slide: quality management for accuracy, fairness and security" loading="lazy" width="1600" height="900" />
+  </button>
+  <figcaption>Quality management.</figcaption>
+</figure>
+</div>
+</section>
+<section class="chapter" id="ask" aria-labelledby="ask-t">
+<span class="chapter__label">07 · The ask</span>
+<h2 id="ask-t">Approve $500,000 today for a 12-week pilot.</h2>
+<p>Go/no-go at week 10 only if quality, fairness and security gates pass. Handover at week 12, when the Product Manager takes ownership of the product, its costs and AI monitoring. At week 20, the CEO decides to expand, modify or stop, and only then releases up to $200K.</p>
+<div class="pull"><p>Doing nothing is not free: about $1.1M in lost revenue next year.</p></div>
+<div class="gallery">
+<figure class="figure reveal">
+  <button type="button" data-full="../../images/wwr/slide-15-1600.webp" aria-label="Enlarge: Slide: conclusion and the ask">
+    <img src="../../images/wwr/slide-15-800.webp" srcset="../../images/wwr/slide-15-800.webp 800w, ../../images/wwr/slide-15-1600.webp 1600w" sizes="(max-width: 900px) 100vw, 800px" alt="Slide: conclusion and the ask" loading="lazy" width="1600" height="900" />
+  </button>
+  <figcaption>Conclusion: our ask.</figcaption>
+</figure>
+<figure class="figure reveal">
+  <button type="button" data-full="../../images/wwr/slide-16-1600.webp" aria-label="Enlarge: Slide: work breakdown structure with 6 deliverables and 32 work packages">
+    <img src="../../images/wwr/slide-16-800.webp" srcset="../../images/wwr/slide-16-800.webp 800w, ../../images/wwr/slide-16-1600.webp 1600w" sizes="(max-width: 900px) 100vw, 800px" alt="Slide: work breakdown structure with 6 deliverables and 32 work packages" loading="lazy" width="1600" height="900" />
+  </button>
+  <figcaption>Backup: work breakdown structure.</figcaption>
+</figure>
+</div>
+</section>
+<section class="chapter" id="shows" aria-labelledby="shows-t">
+<span class="chapter__label">08 · What this project shows</span>
+<h2 id="shows-t">How I plan an AI product responsibly.</h2>
+<div class="grid-2">
+  <div class="box"><h3>Business case first</h3><p>Tying the product to a revenue problem, with a break-even point and a conservative case.</p></div>
+  <div class="box"><h3>Staged investment</h3><p>Releasing money only when a controlled experiment proves value.</p></div>
+  <div class="box"><h3>Responsible AI</h3><p>Accuracy, fairness and "zero fabrication" targets as launch gates, not afterthoughts.</p></div>
+  <div class="box"><h3>Ruthless scope</h3><p>Four must-haves, explicit deferrables and a clear out-of-scope list.</p></div>
+</div>
+</section>
+        </article>
+      </div>
+    </div>
+
+    <section class="section section--dark cinema" aria-labelledby="next-title">
+      <div class="container">
+        <p class="eyebrow">Keep exploring</p>
+        <h2 id="next-title" style="font-size:var(--step-3)">More case studies</h2>
+        <div class="next-cs">
+<a href="../oura-ring-touch/"><span>Case study 01</span><strong>Oura Ring Touch</strong></a>
+<a href="../ebay-easysell/"><span>Case study 02</span><strong>eBay EasySell</strong></a>
+        </div>
+        <div class="hero__actions"><a class="btn btn--ghost" href="../../#contact">Get in touch</a></div>
+      </div>
+    </section>
+  </main>
+
+  <dialog class="lightbox" aria-label="Enlarged slide">
+    <button class="lightbox__close" type="button" aria-label="Close">×</button>
+    <img src="" alt="" />
+    <p></p>
+  </dialog>
+
+  <footer class="footer">
+    <div class="container">
+      <span>© <span data-year>2026</span> Claire Nguyen</span>
+      <span><a href="mailto:clairenguyen.1323@gmail.com">clairenguyen.1323@gmail.com</a> · <a href="tel:+12064375352">(206) 437-5352</a> · <a href="../../">Home</a> · <a href="#top">Back to top ↑</a></span>
+    </div>
+  </footer>
+</body>
+</html>

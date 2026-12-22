@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>eBay EasySell case study · Claire Nguyen</title>
+  <meta name="description" content="Individual design thinking case study: redesigning the eBay selling experience for first-time and casual sellers." />
+  <meta name="theme-color" content="#081322" />
+  <meta property="og:title" content="eBay EasySell case study · Claire Nguyen" />
+  <meta property="og:description" content="Individual design thinking case study: redesigning the eBay selling experience for first-time and casual sellers." />
+  <meta property="og:image" content="../../images/ebay/slide-01-1600.webp" />
+  <link rel="icon" href="../../favicon.svg" type="image/svg+xml" />
+  <script type="module" crossorigin src="../../assets/main-BqzISBdC.js"></script>
+  <link rel="stylesheet" crossorigin href="../../assets/main-Co-_sZq4.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="nav" id="top">
+    <nav class="container nav__inner" aria-label="Main">
+      <a class="nav__brand" href="../../" aria-label="Claire Nguyen, home">
+        <span class="nav__mark" aria-hidden="true">CN</span><span>Claire Nguyen</span>
+      </a>
+      <button class="nav__toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+      <ul class="nav__links" id="nav-links">
+        <li><a href="../../#about">About</a></li>
+        <li><a href="../../#work" aria-current="true">Work</a></li>
+        <li><a href="../../#experience">Experience</a></li>
+        <li><a href="../../#skills">Skills</a></li>
+        <li><a href="../../#resume">Resume</a></li>
+        <li><a href="../../#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="cs-hero cinema" aria-labelledby="cs-title">
+      <div class="container">
+        <a class="crumb" href="../../#work"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg> All case studies</a>
+        <p class="eyebrow">Case study 02 · UX &amp; product strategy</p>
+        <h1 id="cs-title">eBay EasySell: making selling simple for casual sellers</h1>
+        <p class="cs-hero__lede">Redesigning the selling experience for first-time and casual sellers, from root-cause research to an MVP concept and a proposed A/B test.</p>
+        <ul class="tags" aria-label="Project labels">
+<li class="tag tag--type">Individual case study</li>
+<li class="tag">Design Thinking</li>
+<li class="tag">UX &amp; product strategy</li>
+<li class="tag">Experiment design</li>
+        </ul>
+        <div class="letterbox">
+          <img src="../../images/ebay/slide-01-1600.webp" srcset="../../images/ebay/slide-01-800.webp 800w, ../../images/ebay/slide-01-1600.webp 1600w" sizes="(max-width: 1200px) 100vw, 1180px" alt="EasySell title slide: redesigning the selling experience for first-time and casual sellers" width="1600" height="900" fetchpriority="high" />
+        </div>
+      </div>
+    </section>
+
+    <section class="tldr" aria-label="Summary">
+      <div class="container">
+        <div class="tldr__card">
+<div class="tldr__cell"><h2>The problem</h2><p>Casual sellers find listing, pricing, fees and shipping too much effort. eBay’s seller base fell from 25 million (2014) to 17.6 million (2024).</p></div>
+<div class="tldr__cell"><h2>My role</h2><p>Sole author: research, persona and problem definition, concept, prototype approach and test plan.</p></div>
+<div class="tldr__cell"><h2>Methods</h2><p>5 Whys, empathy map, customer journey map, persona, POV, How Might We, feature prioritisation, A/B test design, guardrail metric.</p></div>
+<div class="tldr__cell"><h2>Outcome</h2><p>The EasySell concept, an MVP approach inside the existing app, and a proposed experiment with eight success measures.</p></div>
+        </div>
+        <div class="honesty"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01M11 12h1v5h1"/></svg><p>Concept study based on public sources. No customer testing has been run yet: the experiment and success measures are proposals, not results.</p></div>
+      </div>
+    </section>
+
+    <div class="section">
+      <div class="container cs-layout">
+        <nav class="toc" aria-label="On this page">
+          <h2>On this page</h2>
+          <ol>
+<li><a href="#context">Context</a></li>
+<li><a href="#understand">Understand</a></li>
+<li><a href="#define">Define</a></li>
+<li><a href="#ideate">Ideate</a></li>
+<li><a href="#prototype">Prototype</a></li>
+<li><a href="#test">Test plan</a></li>
+<li><a href="#shows">What this shows</a></li>
+          </ol>
+        </nav>
+        <article>
+<section class="chapter" id="context" aria-labelledby="context-t">
+<span class="chapter__label">01 · Context</span>
+<h2 id="context-t">A marketplace that needs more casual sellers.</h2>
+<p>eBay connects buyers and sellers across 190 markets, with about 135 million buyers and $80 billion in gross merchandise volume, according to the sources I reviewed. It serves three main groups: enthusiast buyers such as collectors, small and medium businesses looking for global reach, and <strong>casual sellers</strong> who want to declutter or flip items they no longer use, listing 1 to 10 items a week.</p>
+<div class="pull"><p>How might we reduce barriers to selling, to attract and retain more casual sellers?</p></div>
+<figure class="figure reveal">
+  <button type="button" data-full="../../images/ebay/slide-02-1600.webp" aria-label="Enlarge: Slide: executive summary with eBay key facts and customer segments">
+    <img src="../../images/ebay/slide-02-800.webp" srcset="../../images/ebay/slide-02-800.webp 800w, ../../images/ebay/slide-02-1600.webp 1600w" sizes="(max-width: 900px) 100vw, 800px" alt="Slide: executive summary with eBay key facts and customer segments" loading="lazy" width="1600" height="900" />
+  </button>
+  <figcaption>Executive summary: key facts and target customers.</figcaption>
+</figure>
+</section>
+<section class="chapter" id="understand" aria-labelledby="understand-t">
+<span class="chapter__label">02 · Understand</span>
+<h2 id="understand-t">Why casual sellers drift away.</h2>
+<div class="grid-3">
+  <div class="box box--accent"><h3>Declining sellers</h3><p>From 25 million (2014) to 17.6 million (2024).</p></div>
+  <div class="box"><h3>Competition</h3><p>Rivals win on automation, low fees and local networks.</p></div>
+  <div class="box"><h3>A solution that isn't landing</h3><p>eBay's existing AI listing tool hasn't removed the friction.</p></div>
+</div>
+<p>I used a <strong>5 Whys</strong> chain to push past the surface answer:</p>
+<ul>
+  <li>Why do casual sellers prefer other platforms?</li>
+  <li>Why does it take so much time and effort?</li>
+  <li>Why do casual sellers prefer ease over profit?</li>
+  <li>Why hasn't eBay simplified the process?</li>
+  <li>Why doesn't the AI-powered listing tool help?</li>
+</ul>
+<div class="pull"><p>How might we make it easier, faster and more convenient for casual sellers to use eBay?</p></div>
+</section>
+<section class="chapter" id="define" aria-labelledby="define-t">
+<span class="chapter__label">03 · Define point of view</span>
+<h2 id="define-t">Meet Chris, and the real problem.</h2>
+<p>Using an empathy map and a customer journey map, I built a persona: <strong>Chris</strong>, a casual seller who wants to earn extra money, reduce clutter and support sustainability. His pain points are a complicated listing process, uncertainty about pricing and fees, and the hassle of packaging, shipping and buyer communication.</p>
+<div class="pull"><p>Key insight: the effort of selling may outweigh the expected benefits.</p></div>
+<figure class="figure reveal">
+  <button type="button" data-full="../../images/ebay/slide-06-1600.webp" aria-label="Enlarge: Slide: persona Chris with key pain points">
+    <img src="../../images/ebay/slide-06-800.webp" srcset="../../images/ebay/slide-06-800.webp 800w, ../../images/ebay/slide-06-1600.webp 1600w" sizes="(max-width: 900px) 100vw, 800px" alt="Slide: persona Chris with key pain points" loading="lazy" width="1600" height="900" />
+  </button>
+  <figcaption>Identifying the main customer problem through Chris.</figcaption>
+</figure>
+<h3>Three needs</h3>
+<div class="grid-3">
+  <div class="box"><h3>Convenience</h3><p>A straightforward process that takes less time and effort.</p></div>
+  <div class="box"><h3>Confidence</h3><p>Clear information about pricing, fees, shipping and responsibilities.</p></div>
+  <div class="box"><h3>Perceived value</h3><p>Financial and personal benefits that justify the effort.</p></div>
+</div>
+<div class="pull"><p>Casual eBay sellers, like Chris, need a simple and reliable way to sell unwanted items because the time, effort and uncertainty involved can outweigh the expected benefits.</p><cite>Point of view statement</cite></div>
+<div class="pull"><p>How might we make selling on eBay easier, faster and more rewarding for casual sellers while maintaining a trustworthy experience for buyers?</p><cite>Final problem definition</cite></div>
+<div class="gallery">
+<figure class="figure reveal">
+  <button type="button" data-full="../../images/ebay/slide-07-1600.webp" aria-label="Enlarge: Slide: customer needs and POV statement">
+    <img src="../../images/ebay/slide-07-800.webp" srcset="../../images/ebay/slide-07-800.webp 800w, ../../images/ebay/slide-07-1600.webp 1600w" sizes="(max-width: 900px) 100vw, 800px" alt="Slide: customer needs and POV statement" loading="lazy" width="1600" height="900" />
+  </button>
+  <figcaption>Customer needs and the POV statement.</figcaption>
+</figure>
+<figure class="figure reveal">
+  <button type="button" data-full="../../images/ebay/slide-08-1600.webp" aria-label="Enlarge: Slide: How Might We questions and final problem definition">
+    <img src="../../images/ebay/slide-08-800.webp" srcset="../../images/ebay/slide-08-800.webp 800w, ../../images/ebay/slide-08-1600.webp 1600w" sizes="(max-width: 900px) 100vw, 800px" alt="Slide: How Might We questions and final problem definition" loading="lazy" width="1600" height="900" />
+  </button>
+  <figcaption>From insights to the design challenge.</figcaption>
+</figure>
+</div>
+</section>
+<section class="chapter" id="ideate" aria-labelledby="ideate-t">
+<span class="chapter__label">04 · Ideate</span>
+<h2 id="ideate-t">Generate options before choosing one.</h2>
+<p>I explored several directions against Chris's needs: simplified listing, AI-powered price suggestions, improved shipping options, a transparent fee calculator, and multiple-item listing.</p>
+<figure class="figure reveal">
+  <button type="button" data-full="../../images/ebay/slide-09-1600.webp" aria-label="Enlarge: Slide: ideation options for casual sellers">
+    <img src="../../images/ebay/slide-09-800.webp" srcset="../../images/ebay/slide-09-800.webp 800w, ../../images/ebay/slide-09-1600.webp 1600w" sizes="(max-width: 900px) 100vw, 800px" alt="Slide: ideation options for casual sellers" loading="lazy" width="1600" height="900" />
+  </button>
+  <figcaption>Generating options before choosing one.</figcaption>
+</figure>
+<h3>The EasySell vision</h3>
+<p>The long-term vision combines listing help, pricing, fee transparency and shipping in one guided flow:</p>
+<ol>
+  <li><strong>Upload and describe:</strong> AI-generated descriptions from photos, which sellers review and correct.</li>
+  <li><strong>Price with confidence:</strong> suggested prices with estimated earnings after fees.</li>
+  <li><strong>Simplify fulfilment:</strong> convenient shipping options, then review and publish.</li>
+  <li><strong>Vote and prioritise:</strong> rank features by customer impact, time saved, technical feasibility and cost.</li>
+</ol>
+<p>The plan is to build the highest-ranked features first as an MVP, and let A/B testing guide later iterations.</p>
+<figure class="figure reveal">
+  <button type="button" data-full="../../images/ebay/slide-10-1600.webp" aria-label="Enlarge: Slide: EasySell vision prototype in four steps">
+    <img src="../../images/ebay/slide-10-800.webp" srcset="../../images/ebay/slide-10-800.webp 800w, ../../images/ebay/slide-10-1600.webp 1600w" sizes="(max-width: 900px) 100vw, 800px" alt="Slide: EasySell vision prototype in four steps" loading="lazy" width="1600" height="900" />
+  </button>
+  <figcaption>EasySell: the vision prototype.</figcaption>
+</figure>
+</section>
+<section class="chapter" id="prototype" aria-labelledby="prototype-t">
+<span class="chapter__label">05 · Prototype</span>
+<h2 id="prototype-t">An MVP inside the app sellers already use.</h2>
+<p>Rather than a new app, EasySell is a digital prototype within eBay's existing mobile app, using AI-powered features to simplify selling. Its objectives: address customer pain points, simplify selling for inexperienced sellers, gather feedback to refine the design, and reduce development cost and risk.</p>
+<figure class="figure reveal">
+  <button type="button" data-full="../../images/ebay/slide-11-1600.webp" aria-label="Enlarge: Slide: EasySell prototype approach and key objectives">
+    <img src="../../images/ebay/slide-11-800.webp" srcset="../../images/ebay/slide-11-800.webp 800w, ../../images/ebay/slide-11-1600.webp 1600w" sizes="(max-width: 900px) 100vw, 800px" alt="Slide: EasySell prototype approach and key objectives" loading="lazy" width="1600" height="900" />
+  </button>
+  <figcaption>Prototype: approach and objectives.</figcaption>
+</figure>
+</section>
+<section class="chapter" id="test" aria-labelledby="test-t">
+<span class="chapter__label">06 · Test plan</span>
+<h2 id="test-t">Does EasySell add value beyond eBay's AI?</h2>
+<p>eBay already has an AI-assisted listing flow, so the real question is <em>incremental</em> value. I designed a randomised A/B test: the current flow as control, EasySell as the treatment, with the same listing task under the same conditions. Participants would be casual, novice and competitor-platform sellers.</p>
+<figure class="figure reveal">
+  <button type="button" data-full="../../images/ebay/slide-13-1600.webp" aria-label="Enlarge: Slide: proposed A/B test comparing the current flow and EasySell">
+    <img src="../../images/ebay/slide-13-800.webp" srcset="../../images/ebay/slide-13-800.webp 800w, ../../images/ebay/slide-13-1600.webp 1600w" sizes="(max-width: 900px) 100vw, 800px" alt="Slide: proposed A/B test comparing the current flow and EasySell" loading="lazy" width="1600" height="900" />
+  </button>
+  <figcaption>Proposed experiment design.</figcaption>
+</figure>
+<h3>What success would look like</h3>
+<div class="table-wrap"><table>
+  <thead><tr><th>Need</th><th>Proposed measures</th></tr></thead>
+  <tbody>
+    <tr><td><strong>Convenience</strong></td><td>Lower listing time · higher task completion · higher usability rating</td></tr>
+    <tr><td><strong>Reassurance</strong></td><td>Higher confidence in the suggested price · easier shipping selection</td></tr>
+    <tr><td><strong>Perceived value</strong></td><td>Better understanding of fees and net earnings · higher intent to use EasySell</td></tr>
+    <tr><td><strong>Guardrail</strong></td><td>Maintain or improve listing accuracy and completeness</td></tr>
+  </tbody>
+</table></div>
+<p><strong>Decision gate:</strong> validate incremental value, then refine and retest, then consider a controlled rollout.</p>
+<figure class="figure reveal">
+  <button type="button" data-full="../../images/ebay/slide-14-1600.webp" aria-label="Enlarge: Slide: eight proposed success criteria and a quality guardrail">
+    <img src="../../images/ebay/slide-14-800.webp" srcset="../../images/ebay/slide-14-800.webp 800w, ../../images/ebay/slide-14-1600.webp 1600w" sizes="(max-width: 900px) 100vw, 800px" alt="Slide: eight proposed success criteria and a quality guardrail" loading="lazy" width="1600" height="900" />
+  </button>
+  <figcaption>Proposed success criteria. These are not actual results.</figcaption>
+</figure>
+</section>
+<section class="chapter" id="shows" aria-labelledby="shows-t">
+<span class="chapter__label">07 · What this project shows</span>
+<h2 id="shows-t">How I frame a product problem.</h2>
+<div class="grid-2">
+  <div class="box"><h3>Root cause, not symptoms</h3><p>Using 5 Whys and a persona to move from "fewer sellers" to "the effort outweighs the benefit".</p></div>
+  <div class="box"><h3>Needs drive the solution</h3><p>Every EasySell feature maps to convenience, confidence or perceived value.</p></div>
+  <div class="box"><h3>Testing the right question</h3><p>Comparing against eBay's existing AI tool, not against nothing, to measure true incremental value.</p></div>
+  <div class="box"><h3>Guardrails matter</h3><p>Pairing speed metrics with a listing-quality guardrail so buyers aren't hurt by faster selling.</p></div>
+</div>
+</section>
+        </article>
+      </div>
+    </div>
+
+    <section class="section section--dark cinema" aria-labelledby="next-title">
+      <div class="container">
+        <p class="eyebrow">Keep exploring</p>
+        <h2 id="next-title" style="font-size:var(--step-3)">More case studies</h2>
+        <div class="next-cs">
+<a href="../oura-ring-touch/"><span>Case study 01</span><strong>Oura Ring Touch</strong></a>
+<a href="../ai-job-seeker-assistant/"><span>Case study 03</span><strong>AI Job Seeker Assistant</strong></a>
+        </div>
+        <div class="hero__actions"><a class="btn btn--ghost" href="../../#contact">Get in touch</a></div>
+      </div>
+    </section>
+  </main>
+
+  <dialog class="lightbox" aria-label="Enlarged slide">
+    <button class="lightbox__close" type="button" aria-label="Close">×</button>
+    <img src="" alt="" />
+    <p></p>
+  </dialog>
+
+  <footer class="footer">
+    <div class="container">
+      <span>© <span data-year>2026</span> Claire Nguyen</span>
+      <span><a href="mailto:clairenguyen.1323@gmail.com">clairenguyen.1323@gmail.com</a> · <a href="tel:+12064375352">(206) 437-5352</a> · <a href="../../">Home</a> · <a href="#top">Back to top ↑</a></span>
+    </div>
+  </footer>
+</body>
+</html>
